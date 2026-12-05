@@ -1,6 +1,6 @@
 cask "skrepka" do
-  version "0.5.0"
-  sha256 "a72c7cd0928bb758d7e0c6819f6aeb08d664d8a9b22339d94540760ffe8c2323"
+  version "0.5.1"
+  sha256 "bae9c2876dc43b3d7a0900fad63d0cde2dc0a2d54bcb394eb7b941aea92adc94"
 
   # No `verified:` — deprecated in Homebrew 6.0, and unnecessary here anyway:
   # the download host and the homepage are the same repository.
